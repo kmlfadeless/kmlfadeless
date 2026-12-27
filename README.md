@@ -1,16 +1,23 @@
-## Hi there 👋
+## Kostiantyn Lozhkin
 
-<!--
-**kmlfadeless/kmlfadeless** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer based in Berlin, Germany.
 
-Here are some ideas to get you started:
+I've worked in IT for over 15 years, including more than a decade
+in backend development for international e-commerce platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My current focus is on applied AI engineering. I build applications
+with Python and language models, combining them with information
+retrieval, computer vision and conventional backend development.
+
+### Portfolio
+
+**[lozhkin.dev](https://lozhkin.dev) — AI Engineering**
+
+AI projects with live demos, source code and detailed explanations
+of how they work, including the engineering decisions behind them.
+
+**[lozhkin.eu](https://lozhkin.eu) — Software Engineering**
+
+My professional experience, technical skills and selected engineering
+contributions, including platform migrations, marketplace integrations,
+search and automation.
